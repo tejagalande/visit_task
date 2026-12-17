@@ -41,22 +41,28 @@ test/
 ## How to Run
 
 ### Prerequisites
-- Flutter SDK (via [FVM](https://fvm.app/) — tested with Flutter 3.50.3 / Dart 3.14.3)
+- Flutter SDK (tested with Flutter 3.50.3 / Dart 3.14.3; optionally via [FVM](https://fvm.app/))
 - **Windows:** Enable Developer Mode (`start ms-settings:developers`) so Flutter plugins can create symlinks.
 - **iOS (if running on iOS):** Add `NSCameraUsageDescription` to `ios/Runner/Info.plist` for the shop-front camera feature.
 
 ### Commands
 
+Run with `flutter` (or `fvm flutter` if using FVM):
+
 ```bash
 # Install dependencies
-fvm flutter pub get
+flutter pub get
+# fvm flutter pub get
 
 # Run on a connected device or emulator
-fvm flutter run
+flutter run
+# fvm flutter run
 
 # Run static analysis
-fvm flutter analyze
+flutter analyze
+# fvm flutter analyze
 
 # Run unit tests
-fvm flutter test
+flutter test
+# fvm flutter test
 ```
